@@ -196,6 +196,9 @@ h2 {
 .row-actions .link {
   text-align: left;
   white-space: nowrap;
+  /* 表格行内的动作保持紧凑：2600 条清单每行不必为按钮留出 40px 高。 */
+  min-height: 24px;
+  padding: 2px 8px;
 }
 :focus-visible {
   outline: 3px solid #ab6e29;
